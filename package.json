@@ -1,0 +1,14 @@
+{
+  "name": "playseeker",
+  "version": "1.0.0",
+  "description": "Full-stack map app for discovering local playgrounds and crowd-sourcing details.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
